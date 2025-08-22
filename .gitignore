@@ -1,0 +1,116 @@
+# ===================================
+# >>> Pastas de ambiente virtual <<<
+# ===================================
+venv/
+env/
+envs/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===================================
+# >>> Dados (evita subir no GitHub) <<<
+# ===================================
+data/raw/
+data/processed/
+data/*.csv
+data/*.parquet
+data/*.json
+data/*.xls
+data/*.xlsx
+
+# Se quiser versionar a estrutura, mas não os dados:
+# Crie um .gitkeep em cada pasta:
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# ===================================
+# >>> Logs e arquivos temporários <<<
+# ===================================
+*.log
+logs/
+*.tmp
+*.temp
+
+# ===================================
+# >>> Sistema operacional <<<
+# ===================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===================================
+# >>> Editores e IDEs <<<
+# ===================================
+# VS Code
+.vscode/
+*.swp
+*.swo
+*~
+
+# PyCharm / IntelliJ
+.idea/
+*.iml
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ===================================
+# >>> Variáveis de ambiente <<<
+# ===================================
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+
+# ===================================
+# >>> Python <<<
+# ===================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ===================================
+# >>> Notebooks (opcional) <<<
+# ===================================
+# Remova esta linha se quiser subir notebooks
+# *.ipynb
+
+# Mas ignore saídas longas
+.ipynb_checkpoints
